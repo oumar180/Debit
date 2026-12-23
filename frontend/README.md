@@ -1,4 +1,4 @@
-# Usine d'eau - Frontend
+# Gestion d'usine d'eau - Frontend
 
 ## Installation
 
